@@ -1,17 +1,32 @@
 {
-  "name":"Fiscoteca — Tributario, IVA e OIC",
-  "short_name":"Fiscoteca",
-  "description":"Banca dati tributaria e contabile orientata alle fonti ufficiali.",
-  "id":"./",
-  "start_url":"./",
-  "scope":"./",
-  "display":"standalone",
-  "background_color":"#07101d",
-  "theme_color":"#07101d",
-  "lang":"it-IT",
-  "icons":[
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
-    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  "name": "Fiscoteca — Manuale operativo fiscale",
+  "short_name": "Fiscoteca",
+  "description": "Manuale operativo fiscale e contabile per casi concreti con fonti ufficiali.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07101d",
+  "theme_color": "#07101d",
+  "lang": "it-IT",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
