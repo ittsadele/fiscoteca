@@ -1,0 +1,23 @@
+FISCOTECA 3.0 — TEST REPORT
+Data: 12/08/2026
+
+ESITO: PASS
+
+- 324 schede / 23 aree
+- JSON principali validi
+- ID univoci
+- relazioni interne valide
+- principali testi unici fiscali di transizione 2027 presenti
+- smoke test ricerca: OIC 19, regime margine auto, riscossione 2027, art. 21 DPR 633
+- sintassi JavaScript app.js: OK
+- sintassi JavaScript sw.js: OK
+- compilazione Python scripts/*.py: OK
+- manifest PWA: OK
+- endpoint statici via HTTP locale: OK
+- pagine Privacy e Metodo: OK
+- workflow GitHub Pages: presente
+- workflow monitor fonti: presente
+- configurazione Cloudflare Pages: presente
+
+Nota ambiente:
+Il browser headless del container è soggetto a una policy amministrativa che blocca le URL locali; non è stato possibile eseguire un test grafico end-to-end automatizzato. Sono stati completati i test strutturali, sintattici, dati e HTTP locale.

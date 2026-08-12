@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "normattiva",
+      "name": "Normattiva OpenData / Normattiva",
+      "type": "official",
+      "url": "https://dati.normattiva.it/",
+      "watch_url": "https://www.normattiva.it/showArchivioNews",
+      "purpose": "Testi normativi vigenti e multivigenti; OpenData e archivio news ufficiale.",
+      "mode": "watch"
+    },
+    {
+      "id": "gu",
+      "name": "Gazzetta Ufficiale",
+      "type": "official",
+      "url": "https://www.gazzettaufficiale.it/",
+      "watch_url": "https://www.gazzettaufficiale.it/",
+      "purpose": "Pubblicazione ufficiale degli atti; homepage e archivio per rilevare nuove pubblicazioni.",
+      "mode": "watch"
+    },
+    {
+      "id": "ae",
+      "name": "Agenzia delle Entrate — Normativa e prassi",
+      "type": "official",
+      "url": "https://www.agenziaentrate.gov.it/portale/normativa-e-prassi",
+      "watch_url": "https://www.agenziaentrate.gov.it/portale/normativa-e-prassi",
+      "purpose": "Circolari, risoluzioni, interpelli e provvedimenti.",
+      "mode": "watch"
+    },
+    {
+      "id": "oic",
+      "name": "Fondazione OIC",
+      "type": "official",
+      "url": "https://www.fondazioneoic.eu/principi-contabili/",
+      "watch_url": "https://www.fondazioneoic.eu/principi-contabili/",
+      "purpose": "Indice e aggiornamenti dei principi contabili nazionali.",
+      "mode": "watch"
+    }
+  ]
+}
