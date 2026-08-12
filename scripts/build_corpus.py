@@ -66,7 +66,7 @@ for n in range(1,95):
       'regimes':['IVA','Ordinario'],'sectors':['Tutti'],
       'summary':('Scheda di accesso all’articolo vigente del D.P.R. 633/1972. ' + (f'Area tematica: {title}. ' if kws else '') + 'Nel 2026 il D.P.R. 633/1972 resta il riferimento operativo; il nuovo Testo unico IVA si applica dal 1° gennaio 2027.'),
       'keywords':['iva','dpr 633 1972',f'articolo {n}',f'art {n}',*kws],
-      'source_name':'Normattiva','source_url':f'https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1972-10-26;633~{art}=',
+      'source_name':'Normattiva','source_url':f'https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Apresidente.repubblica%3Adecreto%3A1972-10-26%3B633~{art}=',
       'verified_on':verified,'citation':f'D.P.R. 26 ottobre 1972, n. 633, art. {n}',
       'body':'Aprire la fonte ufficiale per leggere il testo vigente, le note e la multivigenza. La scheda è un indice e non riproduce automaticamente il testo normativo.',
       'applicability':'Applicabile nel 2026, salvo disposizioni speciali e modifiche successive.',
@@ -99,7 +99,7 @@ for n in range(1,172):
       'summary':('Indice dell’articolo del nuovo Testo unico IVA. ' + (f'{t}. ' if t else '') + 'Le disposizioni del testo unico si applicano dal 1° gennaio 2027.'),
       'keywords':['iva','testo unico iva','dlgs 10 2026',f'articolo {n}',f'art {n}','iva 2027',*new_keywords.get(n,[])],
       'source_name':'Gazzetta Ufficiale',
-      'source_url':f'https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00022&art.dataPubblicazioneGazzetta=2026-01-30&art.flagTipoArticolo=1&art.idArticolo={n}&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1',
+      'source_url':'https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26G00022&atto.dataPubblicazioneGazzetta=2026-01-30&tipoSerie=serie_generale&tipoVigenza=originario',
       'verified_on':verified,'citation':f'D.Lgs. 19 gennaio 2026, n. 10, art. {n}',
       'body':'Consultare la Gazzetta Ufficiale per il testo originario e Normattiva per la multivigenza e le modifiche. Questa scheda è un indice strutturato.',
       'applicability':'Applicazione dal 1° gennaio 2027.','effective_from':'2027-01-01','temporal_status':'futuro_2027',
@@ -144,6 +144,6 @@ def key(x):
     return (4,x.get('title',''))
 base.sort(key=key)
 data['items']=base
-data['meta'].update({'version':'3.0.0','last_updated':verified,'corpus_note':'Indice numerico D.P.R. 633/1972 + indice artt. 1-171 D.Lgs. 10/2026; testo integrale e articoli con suffissi restano sulla fonte ufficiale.'})
+data['meta'].update({'version':'3.1.0','last_updated':verified,'corpus_note':'Indice numerico D.P.R. 633/1972 + indice artt. 1-171 D.Lgs. 10/2026; testo integrale e articoli con suffissi restano sulla fonte ufficiale.'})
 P.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
 print('items',len(base))
